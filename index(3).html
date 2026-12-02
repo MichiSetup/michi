@@ -110,7 +110,7 @@ $("cp").onclick=()=>{const l=$("lnk");l.select();try{navigator.clipboard.writeTe
 $("clr").onclick=()=>{if(confirm("Clear all ticks?")){vis=new Set();save();render()}};
 $("ld").onclick=()=>{const r=dec($("imp").value);if(r){vis=r;save();render();$("imp").value=""}else $("msg").textContent="That doesn't look like a save link."};
 
-const CLOUD_URL="";
+const CLOUD_URL="https://michi-no-eki-4d539-default-rtdb.asia-southeast1.firebasedatabase.app/";
 let cloud=null,syncT=null,lastT=0;
 const cbase=()=>(CLOUD_URL||localStorage.getItem("michiCloud")||"").replace(/\/+$/,"");
 function setCS(t){$("cs").textContent=t}
